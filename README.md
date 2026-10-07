@@ -15,6 +15,18 @@ Two prompts customize the machine:
 - `company`: installs the company-specific packages section from
   `.chezmoidata/packages.yaml` (leave empty on a personal machine)
 - `personal`: installs personal apps (messaging, media...)
+- `gcpVertexProject` (only when `company` is `servier`): GCP project used by
+  OpenCode for Vertex AI. Stored locally in `~/.config/chezmoi/chezmoi.toml`,
+  never committed.
+
+## OpenCode
+
+OpenCode authenticates to Vertex AI with Application Default Credentials.
+Create them once on a new machine:
+
+```sh
+gcloud auth application-default login
+```
 
 ## Packages
 

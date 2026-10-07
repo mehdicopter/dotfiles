@@ -9,7 +9,6 @@
     "sidebar": "auto",
     "scrollbar": false,
     "thinking": "hide",
-    "markdown": "rendered",
-    "verbosity": "medium"
+    "markdown": "rendered"
   }
 }

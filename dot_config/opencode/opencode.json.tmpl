@@ -1,5 +1,10 @@
 {
   "$schema": "https://opencode.ai/config.json",
+  "model": "google-vertex/claude-opus-5-5@default",
+  "formatter": true,
+  "permissions": [
+    { "action": "shell", "resource": "git push *", "effect": "ask" }
+  ],
   "providers": {
     "google-vertex": {
       "settings": {
