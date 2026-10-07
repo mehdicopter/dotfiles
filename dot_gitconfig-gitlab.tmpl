@@ -1,7 +1,3 @@
 [user]
-  username = mehdi.mahfoudi
-{{- if .company }}
+  username = mehdi.mahfoudi.{{ .company }}
   email = mehdi.mahfoudi@{{ .company }}.com
-{{- else }}
-  email = contact@mahfoudi.me
-{{- end }}
