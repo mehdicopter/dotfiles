@@ -1,0 +1,26 @@
+
+
+# <type>(<scope>): <subject>
+#   -> imperative, lowercase, no period, max ~50 chars
+#
+# <body>
+#   -> explain WHAT and WHY (not how), wrap at 72 chars
+#
+# <footer>
+#   -> BREAKING CHANGE: <description>
+#   -> Refs: DAP-123 / Closes #42
+#
+# Types:
+#   feat     new feature
+#   fix      bug fix
+#   docs     documentation only
+#   style    formatting, no code change
+#   refactor code change that neither fixes a bug nor adds a feature
+#   perf     performance improvement
+#   test     adding or fixing tests
+#   build    build system or dependencies
+#   ci       CI configuration
+#   chore    maintenance, tooling
+#   revert   revert a previous commit
+#
+# Add "!" after type/scope for breaking changes: feat(api)!: ...

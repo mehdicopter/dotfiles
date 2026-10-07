@@ -1,20 +1,19 @@
 [user]
   name = Mehdi MAHFOUDI
-  username = mehdicopter
   email = contact@mahfoudi.me
   signingkey = 0xBD294252A04ADE1C!
 [commit]
   gpgsign = true
   verbose = true
+  template = ~/.gitmessage
 [tag]
   gpgSign = true
+  sort = version:refname
 [column]
   ui = auto
 [branch]
   sort = -committerdate
   autoSetupMerge = simple
-[color]
-  ui = true
 [pull]
   rebase = true
 [pager]
@@ -26,10 +25,13 @@
   useForceIfIncludes = true
 [fetch]
   prune = true
+  pruneTags = true
+  all = true
 [diff]
   mnemonicprefix = true
   algorithm = histogram
   colorMoved = default
+  renames = copies
 [merge]
   conflictStyle = zdiff3
 [rebase]
@@ -37,6 +39,7 @@
   autoStash = true
 [rerere]
   enabled = true
+  autoupdate = true
 [help]
   autocorrect = prompt
 [core]
@@ -51,3 +54,7 @@
   defaultBranch = main
 [includeIf "hasconfig:remote.*.url:git@gitlab.com:*/**"]
   path = ~/.gitconfig-gitlab
+[includeIf "hasconfig:remote.*.url:https://gitlab.com/**"]
+  path = ~/.gitconfig-gitlab
+[url "git@github.com:"]
+  insteadOf = https://github.com/
