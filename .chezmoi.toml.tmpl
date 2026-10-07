@@ -1,6 +1,11 @@
 {{- $company := promptStringOnce . "company" "company" -}}
 {{- $personal := promptBoolOnce . "personal" "personal" -}}
+{{- $gcpVertexProject := "" -}}
+{{- if eq $company "servier" -}}
+{{-   $gcpVertexProject = promptStringOnce . "gcpVertexProject" "GCP Vertex AI project ID" -}}
+{{- end -}}
 
 [data]
   company = {{ $company | quote }}
   personal = {{ $personal }}
+  gcpVertexProject = {{ $gcpVertexProject | quote }}

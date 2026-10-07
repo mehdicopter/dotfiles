@@ -5,6 +5,13 @@ install.sh
 LICENSE
 .vscode
 
+.config/opencode/service.json
+.config/opencode/node_modules
+.config/opencode/package.json
+.config/opencode/package-lock.json
+.config/opencode/bun.lock
+
 {{ if ne .company "servier" -}}
 .config/zsh/conf.d/servier.zsh
+.config/opencode
 {{ end -}}
