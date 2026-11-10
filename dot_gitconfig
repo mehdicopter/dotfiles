@@ -54,7 +54,11 @@
   defaultBranch = main
 [includeIf "hasconfig:remote.*.url:git@gitlab.com:*/**"]
   path = ~/.gitconfig-gitlab
+[includeIf "hasconfig:remote.*.url:ssh://git@gitlab.com/**"]
+  path = ~/.gitconfig-gitlab
 [includeIf "hasconfig:remote.*.url:https://gitlab.com/**"]
   path = ~/.gitconfig-gitlab
 [url "git@github.com:"]
   insteadOf = https://github.com/
+[url "ssh://git@gitlab.com/"]
+  insteadOf = https://gitlab.com/
