@@ -3,7 +3,9 @@ darwin:
     - bash
     - bat
     - chezmoi
+    - colima
     - coreutils
+    - docker
     - fping
     - fx
     - fzf
