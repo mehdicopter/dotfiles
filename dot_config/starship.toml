@@ -134,6 +134,8 @@ style = "bg:green"
 format = '[[ $symbol( $version) ](fg:crust bg:green)]($style)'
 
 [python]
+# Prefer the project's uv venv (no activation needed), fall back to PATH
+python_binary = ['./.venv/bin/python', 'python', 'python3']
 symbol = ""
 style = "bg:green"
 format = '[[ $symbol( $version)(\(#$virtualenv\)) ](fg:crust bg:green)]($style)'
