@@ -18,12 +18,10 @@ mouse-hide-while-typing = true
 working-directory = home
 window-inherit-working-directory = false
 tab-inherit-working-directory = false
-window-save-state = always
+window-save-state = never
 
 copy-on-select = clipboard
 
 shell-integration-features = ssh-env,ssh-terminfo
 
 auto-update = off
-
-keybind = global:cmd+grave_accent=toggle_quick_terminal
