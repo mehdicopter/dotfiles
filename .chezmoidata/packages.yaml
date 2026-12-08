@@ -41,20 +41,22 @@ darwin:
     - zsh-history-substring-search
     - zsh-syntax-highlighting
   casks:
+    - 1password
+    - 1password-cli
     - flux-app
     - font-meslo-lg-nerd-font
     - ghostty
+    - google-chrome
     - keepingyouawake
     - raycast
     - rectangle
+    - spotify
     - visual-studio-code
+    - whatsapp
 personal_apps:
   casks:
-    - 1password
-    - 1password-cli
-    - spotify
+    - telegram
     - vlc
-    - whatsapp
 servier:
   brews:
     - anomalyco/tap/opencode-v2
@@ -72,8 +74,10 @@ servier:
     - shellcheck
   casks:
     - arc
+    - azure-cli
     - bruno
     - gcloud-cli
-    - microsoft-teams
+    - microsoft-onenote
     - microsoft-outlook
+    - microsoft-teams
     - onedrive
